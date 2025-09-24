@@ -1,0 +1,22 @@
+v2w3x4y5-z6a7-8901-2345-678901vwxyza|Digital Age Revolution|2023-04-20T08:00:00Z|2023-04-20T18:00:00Z|NULL|Analysis of the digital revolution and its impact on modern society and communication.
+w3x4y5z6-a7b8-9012-3456-789012wxyzab|Internet Development|2023-04-20T09:00:00Z|2023-04-20T12:00:00Z|v2w3x4y5-z6a7-8901-2345-678901vwxyza|Detailed study of the development and evolution of the internet and its global impact.
+x4y5z6a7-b8c9-0123-4567-890123xyzabc|Social Media Era|2023-04-20T13:00:00Z|2023-04-20T16:00:00Z|v2w3x4y5-z6a7-8901-2345-678901vwxyza|Analysis of the rise of social media platforms and their influence on society.
+y5z6a7b8-c9d0-1234-5678-901234yzabcd|Climate Change Research|2023-04-25T08:00:00Z|2023-04-25T17:00:00Z|NULL|Comprehensive research on climate change and its historical development and impact.
+z6a7b8c9-d0e1-2345-6789-012345zabcde|Renewable Energy Transition|2023-04-25T10:00:00Z|2023-04-25T15:00:00Z|y5z6a7b8-c9d0-1234-5678-901234yzabcd|Analysis of the global transition to renewable energy sources and technologies.
+a7b8c9d0-e1f2-3456-7890-123456abcdef|Pandemic Analysis|2023-05-01T08:00:00Z|2023-05-01T18:00:00Z|NULL|Comprehensive analysis of major pandemics throughout history and their societal impact.
+b8c9d0e1-f2g3-4567-8901-234567bcdefg|COVID-19 Pandemic|2023-05-01T10:00:00Z|2023-05-01T16:00:00Z|a7b8c9d0-e1f2-3456-7890-123456abcdef|Detailed analysis of the COVID-19 pandemic and its global impact on society and economy.
+c9d0e1f2-g3h4-5678-9012-345678cdefgh|Vaccine Development|2023-05-01T12:00:00Z|2023-05-01T14:30:00Z|b8c9d0e1-f2g3-4567-8901-234567bcdefg|Analysis of the rapid development of COVID-19 vaccines and their global distribution.
+d0e1f2g3-h4i5-6789-0123-456789defghi|Economic Recovery|2023-05-02T08:00:00Z|2023-05-02T17:00:00Z|b8c9d0e1-f2g3-4567-8901-234567bcdefg|Study of global economic recovery efforts following the COVID-19 pandemic.
+e1f2g3h4-i5j6-7890-1234-567890efghij|Artificial Intelligence Era|2023-05-05T08:00:00Z|2023-05-05T18:00:00Z|NULL|Analysis of the rise of artificial intelligence and its impact on various industries.
+f2g3h4i5-j6k7-8901-2345-678901fghijk|Machine Learning Revolution|2023-05-05T09:00:00Z|2023-05-05T12:00:00Z|e1f2g3h4-i5j6-7890-1234-567890efghij|Detailed study of machine learning technologies and their applications across sectors.
+g3h4i5j6-k7l8-9012-3456-789012ghijkl|Quantum Computing|2023-05-05T13:00:00Z|2023-05-05T16:00:00Z|e1f2g3h4-i5j6-7890-1234-567890efghij|Analysis of quantum computing development and its potential future impact.
+h4i5j6k7-l8m9-0123-4567-890123hijklm|Space Exploration|2023-05-10T08:00:00Z|2023-05-10T18:00:00Z|NULL|Comprehensive analysis of space exploration milestones and future missions.
+i5j6k7l8-m9n0-1234-5678-901234ijklmn|Mars Exploration|2023-05-10T10:00:00Z|2023-05-10T15:00:00Z|h4i5j6k7-l8m9-0123-4567-890123hijklm|Detailed study of Mars exploration missions and their scientific discoveries.
+j6k7l8m9-n0o1-2345-6789-012345jklmno|International Space Station|2023-05-10T11:00:00Z|2023-05-10T14:00:00Z|h4i5j6k7-l8m9-0123-4567-890123hijklm|Analysis of the International Space Station and its role in space research.
+k7l8m9n0-o1p2-3456-7890-123456klmnop|Future Mars Colonization|2023-05-10T15:30:00Z|2023-05-10T17:30:00Z|h4i5j6k7-l8m9-0123-4567-890123hijklm|Study of plans and challenges for future human colonization of Mars.
+l8m9n0o1-p2q3-4567-8901-234567lmnopq|Biotechnology Advances|2023-05-15T08:00:00Z|2023-05-15T18:00:00Z|NULL|Analysis of recent biotechnology advances and their potential impact on medicine.
+m9n0o1p2-q3r4-5678-9012-345678mnopqr|Gene Editing|2023-05-15T09:00:00Z|2023-05-15T12:00:00Z|l8m9n0o1-p2q3-4567-8901-234567lmnopq|Detailed study of gene editing technologies like CRISPR and their applications.
+n0o1p2q3-r4s5-6789-0123-456789nopqrs|Personalized Medicine|2023-05-15T13:00:00Z|2023-05-15T16:00:00Z|l8m9n0o1-p2q3-4567-8901-234567lmnopq|Analysis of personalized medicine approaches and their potential benefits.
+o1p2q3r4-s5t6-7890-1234-567890opqrst|Sustainable Development|2023-05-20T08:00:00Z|2023-05-20T18:00:00Z|NULL|Comprehensive analysis of sustainable development goals and global initiatives.
+p2q3r4s5-t6u7-8901-2345-678901pqrstu|Green Technology|2023-05-20T09:00:00Z|2023-05-20T14:00:00Z|o1p2q3r4-s5t6-7890-1234-567890opqrst|Study of green technology innovations and their environmental impact.
+q3r4s5t6-u7v8-9012-3456-789012qrstuv|Circular Economy|2023-05-20T15:00:00Z|2023-05-20T17:00:00Z|o1p2q3r4-s5t6-7890-1234-567890opqrst|Analysis of circular economy principles and their implementation worldwide.
